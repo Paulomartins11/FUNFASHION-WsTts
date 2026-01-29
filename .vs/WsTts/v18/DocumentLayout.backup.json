@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desenvolvimentos\\API\\Totalsoft-Github\\FUNFASHION-WsTts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADBBACDA-BD6A-4011-BE37-15F8B9A5C779}|WsTts\\WsTts.vbproj|c:\\desenvolvimentos\\api\\totalsoft-github\\funfashion-wstts\\wstts\\service.asmx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ADBBACDA-BD6A-4011-BE37-15F8B9A5C779}|WsTts\\WsTts.vbproj|solutionrelative:wstts\\service.asmx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADBBACDA-BD6A-4011-BE37-15F8B9A5C779}|WsTts\\WsTts.vbproj|c:\\desenvolvimentos\\api\\totalsoft-github\\funfashion-wstts\\wstts\\modulos\\funcoes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{ADBBACDA-BD6A-4011-BE37-15F8B9A5C779}|WsTts\\WsTts.vbproj|solutionrelative:wstts\\modulos\\funcoes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Service.asmx.vb",
+              "DocumentMoniker": "C:\\Desenvolvimentos\\API\\Totalsoft-Github\\FUNFASHION-WsTts\\WsTts\\Service.asmx.vb",
+              "RelativeDocumentMoniker": "WsTts\\Service.asmx.vb",
+              "ToolTip": "C:\\Desenvolvimentos\\API\\Totalsoft-Github\\FUNFASHION-WsTts\\WsTts\\Service.asmx.vb",
+              "RelativeToolTip": "WsTts\\Service.asmx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-29T18:09:09.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Funcoes.vb",
+              "DocumentMoniker": "C:\\Desenvolvimentos\\API\\Totalsoft-Github\\FUNFASHION-WsTts\\WsTts\\Modulos\\Funcoes.vb",
+              "RelativeDocumentMoniker": "WsTts\\Modulos\\Funcoes.vb",
+              "ToolTip": "C:\\Desenvolvimentos\\API\\Totalsoft-Github\\FUNFASHION-WsTts\\WsTts\\Modulos\\Funcoes.vb",
+              "RelativeToolTip": "WsTts\\Modulos\\Funcoes.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-29T18:08:18.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
