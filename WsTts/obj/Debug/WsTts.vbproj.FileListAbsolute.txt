@@ -8,3 +8,13 @@ C:\Desenvolvimentos\API\Totalsoft-Github\WsTts\WsTts\obj\Debug\WsTts.vbproj.Core
 C:\Desenvolvimentos\API\Totalsoft-Github\WsTts\WsTts\obj\Debug\WsTts.vbproj.Up2Date
 C:\Desenvolvimentos\API\Totalsoft-Github\WsTts\WsTts\obj\Debug\WsTts.dll
 C:\Desenvolvimentos\API\Totalsoft-Github\WsTts\WsTts\obj\Debug\WsTts.pdb
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.vbproj.AssemblyReference.cache
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.Resources.resources
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.vbproj.GenerateResource.cache
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.vbproj.CoreCompileInputs.cache
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.dll
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.pdb
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\bin\WsTts.dll
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\bin\WsTts.pdb
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\bin\fastJSON.dll
+C:\Desenvolvimentos\API\Totalsoft-Github\FUNFASHION-WsTts\WsTts\obj\Debug\WsTts.vbproj.Up2Date

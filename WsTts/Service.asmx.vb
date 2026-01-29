@@ -128,7 +128,7 @@ Public Class Service
                 'end if
 
                 Try
-                    uquery = "exec " & uBDPhc.Trim & ".[dbo].[sp_ws_GetArtigos] '" & datahora & "'," & regini & "," & regfim & ",'" & ref & "','" & forref & "','" & cod & "'," & nocl & tpact
+                    uquery = "exec " & uBDPhc.Trim & ".[dbo].[sp_ws_GetArtigos] '" & datahora & "'," & regini & "," & regfim & ",'" & ref & "','" & forref & "','" & cod & "'," & nocl & "," & tpact
 
                     data = SQL_ExecDT(uquery, "data")
 
